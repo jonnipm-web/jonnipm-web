@@ -1,37 +1,70 @@
 # Paulo Martins
 
-Building agentic systems with clear architecture, coordinated parallel development, and evidence-based validation.
+**Electrical Systems Technician & AI Automation Developer** · London, UK
 
-I work at the boundary between software architecture, AI-agent workflows, product engineering, and practical learning systems.
+15 years in electrical infrastructure — MV/LV installations, substations, generators and data centers — now building software and AI-powered automation with the same discipline: clear design, tested behaviour, and evidence before claims.
 
-## What I build
+[LinkedIn](https://www.linkedin.com/in/joaopaulopimentamartins) · 🇬🇧 English · 🇧🇷 [Português ↓](#-português)
 
-- reusable skills and specialized agents;
-- multi-agent coordination patterns;
-- browser-native and evidence-based auditing tools;
-- offline-first and privacy-conscious product systems;
-- documentation that turns complex project experience into repeatable practice.
+---
 
-## Featured public work
+## Background
 
-- [Agentic Evolution Toolkit](https://github.com/jonnipm-web/agentic-evolution-toolkit) — a public methodology for architecture, parallel work, and evidence-based delivery.
-- [Site Guardian](https://github.com/jonnipm-web/site-guardian) — an open-source, read-only website and brand compliance auditor.
-- [Trago Offline Models](https://github.com/jonnipm-web/trago-offline-models) — public distribution assets for an offline translation product; application source remains private.
+- **2010–2025 — Founder & Technical Director, START Soluções em Manutenção Elétrica (São Paulo, Brazil).** Led every project delivered by the company; designed the automatic transfer switch (ATS) panels myself; worked on MV/LV systems, substations, standby generators and data-center power.
+- **Now — Software & AI development.** Building tools and products in Python, Flutter and Supabase, with AI agents in the development workflow.
+- **Studying** Systems Analysis and Development (Brazil, MEC-accredited).
 
-## Martins Agent
+Critical-systems work taught me one rule I bring to software: *if it isn't tested and verified, it isn't done.*
 
-Martins is my configured learning and coordination agent. It helps turn project experience into reusable skills, architecture decisions, clear handoffs, and validation practices.
+---
 
-The public version documents the method. Product source code, private prompts, credentials, data, and infrastructure remain protected.
+## Featured work
 
-## Portfolio principle
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| [**Memory Guardian**](https://github.com/jonnipm-web/memory-guardian) | Windows memory monitoring tool: CLI, policy engine, multi-app audit (Claude Code, Codex, ChatGPT, Chrome, Edge) and Task Scheduler integration | Python · MIT | Public |
+| [**Site Guardian**](https://github.com/jonnipm-web/site-guardian) | Browser-native auditing of websites against brand and design-system rules | Python · tests | Public |
+| **InsightValues Core** — case study | AI-powered project & decision intelligence app (web + mobile). 841 automated tests passing; used daily in production by its author | Flutter · Supabase · Stripe | Private code, public case study |
 
-> Publish the tool, the method, and the learning. Protect the product, the secrets, the data, and the commercial implementation.
+> Product source code, data and credentials stay private. Public repositories show the tools, the method and verifiable results.
 
-## Current focus
+---
 
-Building reliable workflows where people and AI agents can work in parallel without losing architectural clarity, accountability, or evidence.
+## Products in development
 
-## Collaboration
+| Product | What it does | Stage |
+|---|---|---|
+| **InsightValues Quant** | Multi-market financial intelligence platform: market data, portfolio & risk analysis, scenarios | Advanced Lab / Early Access |
+| **AAO — Agent Audit Orchestrator** | Orchestrates and audits AI-agent software development | Commercial preparation · Esade eWorks Incubator |
+| **Family Language AI** | Family language-learning app (PT/EN) with structured curriculum, contextual AI tutor and parental controls | In development · independent audit in progress |
 
-For technical discussion, feedback, or collaboration, open an issue in [Site Guardian](https://github.com/jonnipm-web/site-guardian/issues) or start a discussion in one of the public repositories.
+---
+
+## Tech
+
+`Python` `Flutter / Dart` `Supabase / PostgreSQL` `SQLite` `GitHub Actions` `AI agents (Claude Code)` `AutoCAD / AutoCAD Electrical`
+
+---
+
+## How I work
+
+1. **Design first** — architecture and acceptance criteria before code.
+2. **Test everything** — automated tests and CI on every project I publish.
+3. **Evidence over claims** — I only document results I can reproduce.
+
+---
+
+## 🇧🇷 Português
+
+**Técnico em Sistemas Elétricos & Desenvolvedor de Automação com IA** · Londres, Reino Unido
+
+15 anos em infraestrutura elétrica — instalações de média e baixa tensão, subestações, geradores e data centers. Hoje desenvolvo software e automações com IA usando a mesma disciplina: projeto claro, comportamento testado e evidência antes de afirmação.
+
+- **2010–2025 — Fundador e diretor técnico da START Soluções em Manutenção Elétrica (Osasco-SP).** Atuei em todos os projetos da empresa e desenhei os quadros de transferência automática (QTA/ATS).
+- **Hoje — Desenvolvimento de software e IA** com Python, Flutter e Supabase.
+- **Cursando** Análise e Desenvolvimento de Sistemas.
+
+Projetos em destaque: **Memory Guardian**, **Site Guardian** e o estudo de caso do **InsightValues Core**.
+Em desenvolvimento: **InsightValues Quant**, **AAO** e **Family Language AI** (tabelas acima).
+
+📫 Contato: [LinkedIn](https://www.linkedin.com/in/joaopaulopimentamartins)
