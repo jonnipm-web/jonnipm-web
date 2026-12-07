@@ -1,6 +1,6 @@
 # Paulo Martins
 
-**Electrical Systems Technician & AI Automation Developer** · London, UK
+**Electrical Systems Technician & Software Developer** · AI, automation and quantitative systems · London, UK
 
 Founder and technical builder at **InsightValues**, combining 15 years of critical electrical infrastructure experience with software, AI automation and quantitative systems. My working standard is simple: clear architecture, tested behaviour, and evidence before claims.
 
@@ -48,7 +48,7 @@ Critical-systems work taught me one rule I bring to software: *if it is not test
 | Product | Publicly stated scope | Stage |
 |---|---|---|
 | **InsightValues Quant** | Deterministic financial intelligence for markets, portfolios, risk and news, with IVE as copilot | Early Access — Advanced Lab |
-| **InsightValues Core** | AI-powered project and decision intelligence | Private product / public case study |
+| **InsightValues Core** | AI-powered project and decision intelligence | Private Beta — invite-only |
 | **IVE** | Intelligence and execution engine for context, reasoning, action, verification and memory | Prototype deployed |
 | **AAO — Agent Audit Orchestrator** | Coordination and audit workflows for agent-assisted software development | Commercial preparation |
 | **Family Language AI** | PT/EN language-learning product with structured curriculum and parental controls | In development |
